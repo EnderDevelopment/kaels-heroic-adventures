@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- Kael - The Hero : Minecraft skin layout (64x64 legacy format) -->
+  <!-- Palette:
+       skin  #C68642 / shade #A9713A
+       hair  #3B2A1E (dark brown)
+       eyes  #3D6FBF (blue)
+       tunic #1B2A52 (navy blue)
+       armor #6E4A2E / #5A3A22 (brown leather)
+       belt  #3D6FBF (blue) + #C0C6D4 (silver)
+       pants #2B2B33 (dark), boots #4A3524 (dark brown leather) -->
+
+  <!-- ============ HEAD ============ -->
+  <!-- Face (front, head top area 8,8 to 16,16) -->
+  <g>
+    <rect x="8" y="8" width="8" height="8" fill="#C68642"/>
+    <!-- hair line across forehead -->
+    <rect x="8" y="8" width="8" height="1" fill="#3B2A1E"/>
+    <!-- eyes (blue) -->
+    <rect x="9" y="11" width="1" height="1" fill="#3D6FBF"/>
+    <rect x="14" y="11" width="1" height="1" fill="#3D6FBF"/>
+    <!-- mouth -->
+    <rect x="11" y="14" width="2" height="1" fill="#A9713A"/>
+  </g>
+
+  <!-- Head right side (0,8) -->
+  <rect x="0" y="8" width="8" height="8" fill="#C68642"/>
+  <rect x="0" y="8" width="8" height="1" fill="#3B2A1E"/>
+  <!-- Head left side (16,8) -->
+  <rect x="16" y="8" width="8" height="8" fill="#A9713A"/>
+  <rect x="16" y="8" width="8" height="1" fill="#3B2A1E"/>
+  <!-- Head back (24,8) : mostly hair -->
+  <rect x="24" y="8" width="8" height="8" fill="#3B2A1E"/>
+  <rect x="24" y="12" width="8" height="4" fill="#4A3526"/>
+  <!-- Head top (8,0) -->
+  <rect x="8" y="0" width="8" height="8" fill="#3B2A1E"/>
+  <rect x="9" y="1" width="6" height="2" fill="#4A3526"/>
+  <!-- Head bottom (16,0) -->
+  <rect x="16" y="0" width="8" height="8" fill="#A9713A"/>
+
+  <!-- Hat layer (hair volume): top row of face area -->
+  <rect x="40" y="8" width="8" height="2" fill="#3B2A1E"/>
+  <rect x="32" y="8" width="8" height="1" fill="#3B2A1E"/>
+  <rect x="48" y="8" width="8" height="1" fill="#3B2A1E"/>
+  <rect x="56" y="8" width="8" height="8" fill="#3B2A1E"/>
+
+  <!-- ============ BODY (front 20,20 to 28,32) ============ -->
+  <g>
+    <rect x="20" y="20" width="8" height="12" fill="#1B2A52"/>
+    <!-- leather chest armor over the tunic -->
+    <rect x="20" y="20" width="3" height="8" fill="#6E4A2E"/>
+    <rect x="25" y="20" width="3" height="8" fill="#6E4A2E"/>
+    <!-- armor stitching -->
+    <rect x="22" y="20" width="1" height="8" fill="#5A3A22"/>
+    <rect x="24" y="20" width="1" height="8" fill="#5A3A22"/>
+    <!-- blue-and-silver belt -->
+    <rect x="20" y="29" width="8" height="1" fill="#3D6FBF"/>
+    <rect x="23" y="29" width="2" height="1" fill="#C0C6D4"/>
+  </g>
+  <!-- Body back (32,20) -->
+  <rect x="32" y="20" width="8" height="12" fill="#1B2A52"/>
+  <rect x="32" y="29" width="8" height="1" fill="#3D6FBF"/>
+  <rect x="35" y="29" width="2" height="1" fill="#C0C6D4"/>
+  <!-- Body right (16,20) -->
+  <rect x="16" y="20" width="4" height="12" fill="#141E3A"/>
+  <rect x="16" y="29" width="4" height="1" fill="#3D6FBF"/>
+  <!-- Body left (28,20) -->
+  <rect x="28" y="20" width="4" height="12" fill="#22335E"/>
+  <rect x="28" y="29" width="4" height="1" fill="#3D6FBF"/>
+  <!-- Body top (20,16) / bottom (28,16) -->
+  <rect x="20" y="16" width="8" height="4" fill="#141E3A"/>
+  <rect x="28" y="16" width="8" height="4" fill="#2B2B33"/>
+
+  <!-- ============ RIGHT ARM (40,20 front) ============ -->
+  <rect x="40" y="20" width="4" height="12" fill="#1B2A52"/>
+  <rect x="40" y="24" width="4" height="8" fill="#6E4A2E"/>
+  <rect x="40" y="31" width="4" height="1" fill="#C68642"/>
+  <!-- Arm right (44,20), left (52,20), back (48,20) -->
+  <rect x="44" y="20" width="4" height="12" fill="#5A3A22"/>
+  <rect x="48" y="20" width="4" height="12" fill="#5A3A22"/>
+  <rect x="52" y="20" width="4" height="12" fill="#6E4A2E"/>
+  <!-- Arm top (44,16), bottom (48,16) -->
+  <rect x="44" y="16" width="4" height="4" fill="#6E4A2E"/>
+  <rect x="48" y="16" width="4" height="4" fill="#C68642"/>
+
+  <!-- ============ LEFT ARM (36,52 front) ============ -->
+  <rect x="36" y="52" width="4" height="12" fill="#1B2A52"/>
+  <rect x="36" y="56" width="4" height="7" fill="#6E4A2E"/>
+  <rect x="36" y="63" width="4" height="1" fill="#C68642"/>
+  <rect x="40" y="52" width="4" height="12" fill="#5A3A22"/>
+  <rect x="44" y="52" width="4" height="12" fill="#6E4A2E"/>
+  <rect x="48" y="52" width="4" height="12" fill="#5A3A22"/>
+  <rect x="40" y="48" width="4" height="4" fill="#6E4A2E"/>
+  <rect x="44" y="48" width="4" height="4" fill="#C68642"/>
+
+  <!-- ============ RIGHT LEG (0,20 front) ============ -->
+  <!-- dark trousers -->
+  <rect x="0" y="20" width="4" height="9" fill="#2B2B33"/>
+  <!-- dark brown boot -->
+  <rect x="0" y="29" width="4" height="3" fill="#4A3524"/>
+  <rect x="0" y="31" width="4" height="1" fill="#33241A"/>
+  <rect x="4" y="20" width="4" height="12" fill="#222229"/>
+  <rect x="8" y="20" width="4" height="12" fill="#222229"/>
+  <rect x="12" y="20" width="4" height="12" fill="#2B2B33"/>
+  <rect x="12" y="29" width="4" height="3" fill="#4A3524"/>
+  <rect x="4" y="16" width="4" height="4" fill="#2B2B33"/>
+  <rect x="8" y="16" width="4" height="4" fill="#33241A"/>
+
+  <!-- ============ LEFT LEG (16,52 front) ============ -->
+  <rect x="16" y="52" width="4" height="9" fill="#2B2B33"/>
+  <rect x="16" y="61" width="4" height="3" fill="#4A3524"/>
+  <rect x="16" y="63" width="4" height="1" fill="#33241A"/>
+  <rect x="20" y="52" width="4" height="12" fill="#222229"/>
+  <rect x="24" y="52" width="4" height="12" fill="#222229"/>
+  <rect x="28" y="52" width="4" height="12" fill="#2B2B33"/>
+  <rect x="28" y="61" width="4" height="3" fill="#4A3524"/>
+  <rect x="20" y="48" width="4" height="4" fill="#2B2B33"/>
+  <rect x="24" y="48" width="4" height="4" fill="#33241A"/>
+</svg>
